@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-app-indicator: app indicator component model.
 //!
 //! Real implementation: indicators, events, validation, deterministic storage.
