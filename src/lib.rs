@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-app-indicator: system-tray / app-indicator lifecycle manager.
 //!
