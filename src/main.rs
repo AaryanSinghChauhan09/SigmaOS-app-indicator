@@ -24,9 +24,7 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-app-indicator [--config PATH] [--state-dir PATH] <command>\n\
+const USAGE: &str = "usage: sigmaos-app-indicator [--config PATH] [--state-dir PATH] <command>\n\
          \n\
          commands:\n\
          \x20 add <id> <name> <icon> <command...>\n\
@@ -35,15 +33,22 @@ fn usage() -> ! {
          \x20 start <id>\n\
          \x20 stop <id>\n\
          \x20 status [id]\n\
-         \x20 icon <name>"
-    );
+         \x20 icon <name>";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let mut args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let mut mgr = IndicatorManager::new();
     if let Some(pos) = args.iter().position(|a| a == "--config") {
