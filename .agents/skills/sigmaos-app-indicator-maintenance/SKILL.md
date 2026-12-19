@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-indicator-maintenance
-description: Maintain SigmaOS-app-indicator (system): app indicator
+description: "Maintain SigmaOS-app-indicator (system): app indicator"
 ---
 
 # SigmaOS-app-indicator Maintenance & Parity Skill
