@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-app-indicator Component Wiki
+# SigmaOS-app-indicator Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-app-indicator provides app indicator for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+app indicator
 
-## Principles
-- Single Responsibility
-- SigmaOS-app-indicator Abstraction
-- Fail-Fast on SigmaOS-app-indicator Initialization Errors
-- Deterministic SigmaOS-app-indicator Setup
-- Clear Abstraction Over SigmaOS-app-indicator APIs
-- Composition over Inheritance for SigmaOS-app-indicator extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-app-indicator follows a SigmaOS-app-indicator pattern:
-- **SigmaOS-app-indicator Core**: Provides SigmaOS-app-indicator support, SigmaOS-app-indicator management, and SigmaOS-app-indicator tracking
-- **Management**: Supports SigmaOS-app-indicator management, SigmaOS-app-indicator configuration, and SigmaOS-app-indicator lifecycle
-- **Tracking**: Supports SigmaOS-app-indicator status, SigmaOS-app-indicator tracking, and SigmaOS-app-indicator lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-app-indicator configurations or unsupported SigmaOS-app-indicator types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-app-indicator by given configuration
--  - Register a SigmaOS-app-indicator by given name
--  - Get SigmaOS-app-indicator status and SigmaOS-app-indicator availability
--  - Track SigmaOS-app-indicator management and SigmaOS-app-indicator tracking
-- Error types for SigmaOS-app-indicator failure scenarios or unsupported SigmaOS-app-indicator types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-app-indicator configuration
-2. **Act**: Execute the code under test (SigmaOS-app-indicator init, SigmaOS-app-indicator management)
-3. **Assert**: Verify the expected SigmaOS-app-indicator results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-app-indicator-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-app-indicator initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-app-indicator failure scenarios
-- Unit tests provided for SigmaOS-app-indicator management and configuration
-- Integration tests for full SigmaOS-app-indicator system with actual SigmaOS-app-indicator integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-app-indicator types
-- Expand SigmaOS-app-indicator capabilities (SigmaOS-app-indicator features, SigmaOS-app-indicator configurations, SigmaOS-app-indicator tracking)
-- Add lifecycle features (SigmaOS-app-indicator tracking, SigmaOS-app-indicator lifecycle, SigmaOS-app-indicator propagation)
-- Create integration tests with actual SigmaOS-app-indicator systems and SigmaOS-app-indicator integration
-- Implement SigmaOS-app-indicator persistence and SigmaOS-app-indicator state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
