@@ -7,7 +7,7 @@ description = "system-tray / app-indicator lifecycle manager"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-app-indicator"]
 depends_on = []
 
 [maturity]
