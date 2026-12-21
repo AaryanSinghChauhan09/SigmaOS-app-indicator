@@ -4,7 +4,7 @@ app indicator
 
 ## Overview
 
-`SigmaOS-app-indicator` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-app-indicator` — system-tray / app-indicator lifecycle manager. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
