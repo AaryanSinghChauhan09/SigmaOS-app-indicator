@@ -1,6 +1,6 @@
 # SigmaOS-app-indicator
 
-- **Description:** app indicator
+- **Description:** SigmaOS-app-indicator — Desktop component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~622 non-empty LOC
 - **Tests:** `tests/` present
