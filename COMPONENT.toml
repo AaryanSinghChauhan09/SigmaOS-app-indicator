@@ -3,7 +3,7 @@ name = "SigmaOS-app-indicator"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-app-indicator — Desktop component for SigmaOS."
+description = "system-tray / app-indicator lifecycle manager"
 upstream = []
 
 [contract]
