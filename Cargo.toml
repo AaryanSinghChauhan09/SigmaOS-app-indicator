@@ -3,7 +3,7 @@ name = "SigmaOS-app-indicator"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS app-indicator component - desktop"
+description = "system-tray / app-indicator lifecycle manager"
 
 [lib]
 name = "app_indicator"
