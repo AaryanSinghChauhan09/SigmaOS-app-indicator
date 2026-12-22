@@ -4,7 +4,7 @@ app indicator
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-app-indicator`
 - **Maturity:** Implemented
 - **Language:** rust
 
