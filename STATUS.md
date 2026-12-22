@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** app indicator
+- **Description:** system-tray / app-indicator lifecycle manager
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-app-indicator` · Version `0.1.0` · Kind `desktop` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
